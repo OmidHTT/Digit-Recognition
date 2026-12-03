@@ -1,0 +1,17 @@
+# Heavy models (downloaded from Drive or Hugging Face)
+models/
+*.pth
+
+# Virtual environment and temporary files
+.venv/
+__pycache__/
+*.pyc
+
+# Data and test images
+data/
+feedback.db
+feedback_images/
+test*.png
+
+# Git files
+.git/
